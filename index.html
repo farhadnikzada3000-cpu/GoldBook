@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14283c">
+<title>FARHAD GOLD BOOK</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#f3f5f8;--panel:#fff;--text:#172536;--muted:#6d7b8b;--line:#e1e6ed;--accent:#bd8b32;--accent2:#f3e7ce;--navy:#14283c;--danger:#c94c4c;--shadow:0 8px 26px #152b4010}
+[data-theme="dark"]{--bg:#0e1722;--panel:#182535;--text:#edf3f8;--muted:#a9b6c4;--line:#2c3b4d;--accent:#e0b45d;--accent2:#3a3325;--navy:#0c1723;--danger:#ff7777;--shadow:0 8px 26px #0003}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,"Noto Sans Arabic",Arial,sans-serif;font-size:14px}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}
+.app{max-width:760px;margin:auto;padding:14px 14px 90px}
+.hero{background:linear-gradient(135deg,#102338,#25435b);color:white;border-radius:22px;padding:22px 19px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff20;border-radius:50%;left:-55px;top:-85px;box-shadow:0 0 0 22px #ffffff08,0 0 0 44px #ffffff06}
+.brand{font-size:23px;font-weight:800;letter-spacing:1px;direction:ltr;text-align:right}.sub{color:#c6d3df;margin-top:7px;font-size:12px}
+.heroRow{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.goldMark{font-size:36px;color:#e3b85e}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;position:relative;z-index:1}
+.stat{background:#ffffff16;border:1px solid #ffffff1a;border-radius:14px;padding:12px}.stat b{font-size:22px;display:block}.stat span{font-size:11px;color:#d0dbe4}
+.toolbar{display:flex;gap:9px;margin:16px 0 12px}.search{flex:1;min-width:0}
+input,textarea,select{width:100%;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);padding:12px;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+.btn{padding:11px 14px;border-radius:12px;background:var(--panel);color:var(--text);border:1px solid var(--line);font-weight:600}
+.btn.primary{background:var(--accent);color:#1d2630;border:0}.btn.soft{background:var(--accent2);color:var(--text);border:0}.btn.danger{color:var(--danger)}
+.iconbtn{width:44px;min-width:44px;padding:0;font-size:18px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0 18px}
+.sectionHead{display:flex;justify-content:space-between;align-items:center;margin:20px 2px 10px}.sectionHead h2{font-size:16px;margin:0}
+.filters{display:flex;gap:7px;overflow:auto;padding:2px 0 10px}.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:30px;padding:8px 12px;font-size:12px}.chip.active{background:var(--accent2);color:var(--text);border-color:var(--accent)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;box-shadow:var(--shadow)}
+.cardTop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.num{color:var(--accent);font-weight:800;direction:ltr}.card h3{margin:5px 0 8px;font-size:15px}.meta{color:var(--muted);font-size:11px;display:flex;gap:10px;flex-wrap:wrap}.desc{color:var(--muted);font-size:12px;line-height:1.8;margin-top:10px;white-space:pre-wrap}
+.cardBtns{display:flex;gap:7px;margin-top:12px}.cardBtns button{font-size:12px;padding:8px 11px}
+.badge{background:var(--accent2);border-radius:30px;padding:5px 9px;font-size:11px}
+.empty{text-align:center;color:var(--muted);padding:32px 12px;border:1px dashed var(--line);border-radius:16px;line-height:2}
+.hidden{display:none!important}
+.modal{position:fixed;inset:0;background:#0008;z-index:5;display:flex;align-items:flex-end;justify-content:center;padding:12px}
+.sheet{width:100%;max-width:700px;max-height:92vh;overflow:auto;background:var(--bg);border-radius:22px 22px 14px 14px;padding:17px}
+.sheetHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.sheetHead h2{font-size:17px;margin:0}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{margin-bottom:11px}.field label{display:block;color:var(--muted);font-size:12px;margin:0 2px 6px}.full{grid-column:1/-1}
+textarea{min-height:82px;resize:vertical;line-height:1.8}
+.filebox{border:1px dashed var(--line);border-radius:13px;padding:12px;background:var(--panel)}.filebox small{color:var(--muted);display:block;margin-bottom:8px}
+.preview{display:flex;gap:8px;overflow:auto;margin-top:8px;min-height:8px;align-items:center}.preview img,.preview video{display:block;flex:0 0 105px;width:105px;height:75px;object-fit:contain;border-radius:9px;background:#111}.preview .previewMsg{font-size:11px;color:var(--muted);padding:8px}
+.footer{color:var(--muted);text-align:center;font-size:10px;margin:24px 0}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#14283c;color:#fff;padding:11px 16px;border-radius:30px;z-index:10;box-shadow:var(--shadow);font-size:12px}
+.detailMedia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.detailMedia img,.detailMedia video{display:block;width:100%;height:190px;max-height:42vh;object-fit:contain;background:#111;border-radius:10px}.detailMedia img{cursor:zoom-in}.mediaTile{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:5px}.mediaTile small{display:block;color:var(--muted);font-size:10px;padding:4px}.lightbox{position:fixed;inset:0;background:#000e;z-index:9;display:flex;align-items:center;justify-content:center;padding:12px}.lightbox img{max-width:100%;max-height:88vh;object-fit:contain}.lightbox button{position:absolute;top:calc(12px + env(safe-area-inset-top));left:12px;background:#fff;color:#111;border-radius:50%;width:42px;height:42px;font-size:22px}
+@media(min-width:600px){.modal{align-items:center}.sheet{border-radius:22px}.actions{grid-template-columns:repeat(4,1fr)}}
+
+/* FARHAD GOLD BOOK v1.5 visual refresh */
+:root{
+ --bg:#f1f5ff;--panel:#ffffff;--text:#17233b;--muted:#586985;--line:#d7e1f3;
+ --accent:#ff9f43;--accent2:#fff0d9;--navy:#263c78;
+ --shadow:0 10px 24px rgba(39,67,130,.13),0 3px 7px rgba(39,67,130,.08)
+}
+[data-theme="dark"]{
+ --bg:#101a31;--panel:#1b2b4a;--text:#f4f7ff;--muted:#bdc9e2;--line:#34496f;
+ --accent:#ffc15a;--accent2:#3a3150;--navy:#111d38;
+ --shadow:0 12px 26px rgba(0,0,0,.32),0 3px 8px rgba(0,0,0,.22)
+}
+body{font-size:17px;line-height:1.65}
+.app{max-width:900px;padding:18px 16px 100px}
+.hero{
+ background:linear-gradient(135deg,#253b83 0%,#3868b5 48%,#7547a8 100%);
+ border:1px solid rgba(255,255,255,.25);
+ border-radius:26px;padding:28px 22px;
+ box-shadow:0 15px 30px rgba(36,58,120,.28),inset 0 2px 0 rgba(255,255,255,.22)
+}
+.brand{
+ font-size:clamp(29px,5vw,37px);font-weight:900;letter-spacing:1.5px;
+ background:linear-gradient(90deg,#fff3b0,#ffffff 48%,#ffd17a);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+ text-shadow:0 3px 10px rgba(0,0,0,.18)
+}
+.sub{font-size:15px;color:#f0edff}
+.goldMark{font-size:44px;color:#ffe08a;text-shadow:0 4px 12px #172b6555}
+.stat{border-radius:17px;background:linear-gradient(145deg,#ffffff2b,#ffffff12);box-shadow:inset 0 1px 0 #ffffff35,0 5px 12px #172b6520}
+.stat b{font-size:27px}.stat span{font-size:13px}
+button,input,textarea,select{font-size:16px}
+input,textarea,select{padding:14px 13px;border-radius:14px;min-height:48px}
+.btn{font-size:15px;padding:13px 16px;border-radius:14px;box-shadow:0 4px 0 rgba(27,45,82,.12),0 7px 15px rgba(27,45,82,.09);transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(27,45,82,.12)}
+.btn.primary{background:linear-gradient(135deg,#ffbd59,#ff914d);color:#3b2b18;box-shadow:0 4px 0 #d97835,0 8px 16px #d9783530}
+.btn.soft{background:linear-gradient(135deg,#fff0cf,#f6dcae)}
+.sectionHead h2{font-size:20px}
+.card{border-radius:20px;padding:18px;border:1px solid var(--line);box-shadow:0 9px 0 rgba(43,70,126,.055),0 13px 24px rgba(39,67,130,.10),inset 0 1px 0 rgba(255,255,255,.7)}
+[data-theme="dark"] .card{box-shadow:0 8px 0 rgba(0,0,0,.12),0 13px 24px rgba(0,0,0,.2),inset 0 1px 0 #ffffff0d}
+.card h3{font-size:19px}
+.meta{font-size:14px}
+.desc{font-size:15px;line-height:2}
+.chip{font-size:14px;padding:10px 14px}
+.badge{font-size:13px;padding:6px 11px}
+.field label{font-size:15px}
+.filebox{border-radius:16px;padding:15px}
+.filebox small{font-size:14px}
+.preview img,.preview video{width:120px;height:88px;flex-basis:120px}
+.sheet{border-radius:25px 25px 16px 16px;padding:20px}
+.sheetHead h2{font-size:21px}
+.footer{
+ margin:30px 0 12px;padding:20px 14px;border-radius:20px;
+ background:linear-gradient(145deg,#253b83,#644b9d);
+ color:#fff;box-shadow:0 9px 0 rgba(34,52,105,.12),0 14px 24px rgba(34,52,105,.2);
+ font-size:14px;line-height:2
+}
+.footerBrand{font-size:23px;font-weight:900;letter-spacing:1.2px;direction:ltr}
+.maker{font-size:17px;margin-top:5px}
+.maker strong{color:#ffe09a}
+.footerNote{font-size:13px;color:#e3e8ff;margin-top:5px}
+@media(max-width:520px){
+ body{font-size:16px}.brand{font-size:27px}.hero{padding:23px 17px}
+ .formgrid{gap:8px}.card h3{font-size:18px}
+ .detailMedia img,.detailMedia video{height:160px}
+}
+
+/* FARHAD GOLD BOOK v1.6 - gold ingot header, larger fonts */
+body{font-size:19px}
+.app{max-width:1000px}
+.hero{isolation:isolate}
+.heroRow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 18px}
+.brandWrap{position:relative;isolation:isolate;display:inline-block;direction:ltr}
+.brand{
+ position:relative;display:inline-block;font-size:clamp(34px,6.4vw,54px);font-weight:900;letter-spacing:2px;line-height:1.15;
+ background:linear-gradient(180deg,#fff6c9 0%,#ffe27a 18%,#f4b92c 40%,#b8790f 52%,#ffd75e 68%,#fff0a0 82%,#c8891a 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;
+ filter:drop-shadow(0 -1px 0 #fff8d0) drop-shadow(0 1px 0 #7a4e08)
+}
+.brandWrap::before{
+ content:attr(data-text);position:absolute;left:0;top:0;z-index:-1;white-space:nowrap;
+ font-size:clamp(34px,6.4vw,54px);font-weight:900;letter-spacing:2px;line-height:1.15;color:#6b4508;
+ text-shadow:1px 1px 0 #7a5009,2px 2px 0 #6b4508,3px 3px 0 #5c3a06,4px 4px 0 #4e3105,5px 5px 0 #402704,6px 6px 9px rgba(0,0,0,.55)
+}
+.sub{font-size:19px;margin-top:12px}
+.goldMark{position:relative;isolation:isolate;direction:ltr;font-weight:900;font-size:clamp(46px,9vw,76px);line-height:1;letter-spacing:2px;color:transparent;text-shadow:none;margin-inline:auto}
+.goldMark .g3{
+ position:relative;display:inline-block;
+ background:linear-gradient(180deg,#fffbe0 0%,#ffe680 16%,#ffc83a 38%,#b87a10 52%,#ffd24f 68%,#fff2a8 84%,#d09020 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 -1px 0 #fffbe0) drop-shadow(0 1px 0 #7a4e08)
+}
+.goldMark::before{
+ content:attr(data-text);position:absolute;left:0;top:0;z-index:-1;white-space:nowrap;color:#6b4508;
+ text-shadow:1px 1px 0 #7d520a,2px 2px 0 #744c09,3px 3px 0 #6b4508,4px 4px 0 #5e3d07,5px 5px 0 #513406,6px 6px 0 #452b05,7px 7px 0 #3a2304,8px 8px 12px rgba(0,0,0,.6)
+}
+.stat b{font-size:32px}.stat span{font-size:16px}
+button,input,textarea,select{font-size:19px}
+.btn{font-size:18px;padding:15px 18px}
+.iconbtn{font-size:22px;width:52px;min-width:52px}
+input,textarea,select{padding:16px 14px;min-height:54px}
+.sectionHead h2{font-size:24px}
+.chip{font-size:17px;padding:11px 16px}
+.card h3{font-size:23px}
+.num{font-size:19px}
+.meta{font-size:17px}
+.desc{font-size:18px;line-height:2.05}
+.cardBtns button{font-size:16px;padding:10px 14px}
+.badge{font-size:16px;padding:7px 12px}
+.field label{font-size:18px}
+.filebox small{font-size:17px}
+.preview .previewMsg{font-size:15px}
+.mediaTile small{font-size:14px}
+.sheetHead h2{font-size:25px}
+.toast{font-size:17px}
+.footer{padding:24px 16px;line-height:2.1}
+.footerBrand{direction:rtl;font-size:32px;letter-spacing:0;font-weight:900;
+ background:linear-gradient(180deg,#fff6c9,#ffd75e 45%,#c8891a 60%,#ffe58a);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 2px 0 #5c3a06) drop-shadow(0 4px 5px rgba(0,0,0,.4))}
+.maker{font-size:21px;margin-top:8px}
+.contact{font-size:20px;margin-top:6px;direction:ltr;unicode-bidi:isolate}
+.contact a{color:#fff;text-decoration:none}
+.footerNote{font-size:16px;margin-top:10px}
+@media(max-width:520px){
+ body{font-size:18px}.brand,.brandWrap::before{font-size:clamp(28px,8.2vw,38px);letter-spacing:1px}
+ .goldMark{font-size:clamp(44px,13vw,60px)}.card h3{font-size:21px}.footerBrand{font-size:28px}
+}
+
+/* v1.6b - compact one-line footer, candle chart */
+.brandRow{display:flex;align-items:center;gap:12px;direction:ltr}
+.candles{flex:0 0 auto;width:clamp(36px,6.5vw,58px);height:auto;filter:drop-shadow(2px 3px 2px rgba(0,0,0,.5))}
+.footer{padding:12px 8px;margin:22px 0 10px;line-height:1.5}
+.footerBrand{font-size:26px;margin-bottom:4px}
+.footLine{display:flex;justify-content:center;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;font-size:clamp(8px,2.2vw,13px);color:#e3e8ff;direction:rtl}
+.footLine a{color:#fff;text-decoration:none;direction:ltr;unicode-bidi:isolate}
+.footLine strong{color:#ffe09a}.footLine i{font-style:normal;opacity:.6}
+@media(max-width:520px){.brandRow{gap:7px}.candles{width:34px}.brand,.brandWrap::before{font-size:clamp(22px,6.3vw,34px);letter-spacing:.5px}.footerBrand{font-size:24px}}
+
+/* v1.6c - big candle chart top-left, smaller XAU/USD */
+.heroText{flex:1 1 auto;min-width:0}
+.brandRow{justify-content:flex-end}
+.goldMark{display:table;margin:10px 0 0;font-size:clamp(26px,4.6vw,40px)}
+.goldMark::before{text-shadow:1px 1px 0 #7d520a,2px 2px 0 #6b4508,3px 3px 0 #5c3a06,4px 4px 6px rgba(0,0,0,.55)}
+.chartBox{direction:ltr;flex:0 0 auto;display:flex}
+.candles{width:clamp(170px,26vw,250px);height:auto;filter:drop-shadow(0 8px 10px rgba(10,20,60,.45)) drop-shadow(0 2px 0 rgba(255,255,255,.3))}
+@media(max-width:620px){
+ .chartBox{order:-1;flex-basis:100%;justify-content:flex-start}
+ .candles{width:min(58vw,230px)}
+}
+
+/* v1.6d - compact header: chart top-left, small footprint */
+.candles{width:clamp(130px,17vw,175px)}
+@media(max-width:620px){
+ .heroRow{display:grid;grid-template-columns:1fr auto;grid-template-areas:"gold chart" "brand brand" "sub sub";gap:6px 10px;align-items:center}
+ .heroText{display:contents}
+ .goldMark{grid-area:gold;justify-self:start;align-self:center;margin:0;font-size:clamp(30px,9vw,42px)}
+ .chartBox{grid-area:chart;order:0;flex-basis:auto;justify-content:flex-start}
+ .candles{width:min(34vw,135px)}
+ .brandRow{grid-area:brand}
+ .sub{grid-area:sub;margin-top:2px}
+ .hero{padding:16px 15px}
+}
+
+</style>
+</head>
+<body>
+<div class="app">
+<header class="hero">
+ <div class="heroRow"><div class="heroText"><div class="brandRow"><div class="brandWrap" data-text="FARHAD GOLD BOOK"><div class="brand">FARHAD GOLD BOOK</div></div></div><div class="goldMark" data-text="XAU/USD"><span class="g3">XAU/USD</span></div><div class="sub">دفتر تخصصی ثبت و آرشیو استراتژی‌های طلا</div></div><div class="chartBox"><svg class="candles" viewBox="0 0 240 160" aria-hidden="true"><rect x="2" y="2" width="236" height="156" rx="14" fill="#fff" opacity=".94"/><g stroke="#cfd9ee" stroke-width=".8"><line x1="8" y1="20" x2="232" y2="20"/><line x1="8" y1="42" x2="232" y2="42"/><line x1="8" y1="64" x2="232" y2="64"/><line x1="8" y1="86" x2="232" y2="86"/><line x1="8" y1="108" x2="232" y2="108"/><line x1="8" y1="130" x2="232" y2="130"/><line x1="10" y1="8" x2="10" y2="152"/><line x1="30" y1="8" x2="30" y2="152"/><line x1="50" y1="8" x2="50" y2="152"/><line x1="70" y1="8" x2="70" y2="152"/><line x1="90" y1="8" x2="90" y2="152"/><line x1="110" y1="8" x2="110" y2="152"/><line x1="130" y1="8" x2="130" y2="152"/><line x1="150" y1="8" x2="150" y2="152"/><line x1="170" y1="8" x2="170" y2="152"/><line x1="190" y1="8" x2="190" y2="152"/><line x1="210" y1="8" x2="210" y2="152"/><line x1="230" y1="8" x2="230" y2="152"/></g><g><line x1="20" y1="55" x2="20" y2="115" stroke="#2fb300" stroke-width="2.6" stroke-linecap="round"/><rect x="13.5" y="68" width="13" height="28" rx="1.5" fill="#2fb300" stroke="#1f7a00" stroke-width="1"/><rect x="13.5" y="68" width="4" height="28" rx="1.5" fill="#fff" opacity=".28"/><line x1="40" y1="45" x2="40" y2="105" stroke="#f01818" stroke-width="2.6" stroke-linecap="round"/><rect x="33.5" y="58" width="13" height="32" rx="1.5" fill="#f01818" stroke="#a30d0d" stroke-width="1"/><rect x="33.5" y="58" width="4" height="32" rx="1.5" fill="#fff" opacity=".28"/><line x1="60" y1="48" x2="60" y2="110" stroke="#f01818" stroke-width="2.6" stroke-linecap="round"/><rect x="53.5" y="70" width="13" height="22" rx="1.5" fill="#f01818" stroke="#a30d0d" stroke-width="1"/><rect x="53.5" y="70" width="4" height="22" rx="1.5" fill="#fff" opacity=".28"/><line x1="80" y1="55" x2="80" y2="118" stroke="#f01818" stroke-width="2.6" stroke-linecap="round"/><rect x="73.5" y="78" width="13" height="22" rx="1.5" fill="#f01818" stroke="#a30d0d" stroke-width="1"/><rect x="73.5" y="78" width="4" height="22" rx="1.5" fill="#fff" opacity=".28"/><line x1="100" y1="85" x2="100" y2="135" stroke="#f01818" stroke-width="2.6" stroke-linecap="round"/><rect x="93.5" y="92" width="13" height="22" rx="1.5" fill="#f01818" stroke="#a30d0d" stroke-width="1"/><rect x="93.5" y="92" width="4" height="22" rx="1.5" fill="#fff" opacity=".28"/><line x1="120" y1="55" x2="120" y2="115" stroke="#2fb300" stroke-width="2.6" stroke-linecap="round"/><rect x="113.5" y="68" width="13" height="32" rx="1.5" fill="#2fb300" stroke="#1f7a00" stroke-width="1"/><rect x="113.5" y="68" width="4" height="32" rx="1.5" fill="#fff" opacity=".28"/><line x1="140" y1="45" x2="140" y2="95" stroke="#2fb300" stroke-width="2.6" stroke-linecap="round"/><rect x="133.5" y="52" width="13" height="30" rx="1.5" fill="#2fb300" stroke="#1f7a00" stroke-width="1"/><rect x="133.5" y="52" width="4" height="30" rx="1.5" fill="#fff" opacity=".28"/><line x1="160" y1="25" x2="160" y2="80" stroke="#2fb300" stroke-width="2.6" stroke-linecap="round"/><rect x="153.5" y="34" width="13" height="28" rx="1.5" fill="#2fb300" stroke="#1f7a00" stroke-width="1"/><rect x="153.5" y="34" width="4" height="28" rx="1.5" fill="#fff" opacity=".28"/><line x1="180" y1="14" x2="180" y2="65" stroke="#f01818" stroke-width="2.6" stroke-linecap="round"/><rect x="173.5" y="20" width="13" height="26" rx="1.5" fill="#f01818" stroke="#a30d0d" stroke-width="1"/><rect x="173.5" y="20" width="4" height="26" rx="1.5" fill="#fff" opacity=".28"/><line x1="200" y1="16" x2="200" y2="70" stroke="#f01818" stroke-width="2.6" stroke-linecap="round"/><rect x="193.5" y="24" width="13" height="28" rx="1.5" fill="#f01818" stroke="#a30d0d" stroke-width="1"/><rect x="193.5" y="24" width="4" height="28" rx="1.5" fill="#fff" opacity=".28"/><line x1="220" y1="12" x2="220" y2="48" stroke="#2fb300" stroke-width="2.6" stroke-linecap="round"/><rect x="213.5" y="20" width="13" height="12" rx="1.5" fill="#2fb300" stroke="#1f7a00" stroke-width="1"/><rect x="213.5" y="20" width="4" height="12" rx="1.5" fill="#fff" opacity=".28"/></g></svg></div></div>
+ <div class="stats"><div class="stat"><b id="count">۰</b><span>استراتژی ثبت‌شده</span></div><div class="stat"><b id="mediaCount">۰</b><span>عکس و ویدئوی پیوست‌شده</span></div></div>
+</header>
+<div class="toolbar"><input id="search" class="search" placeholder="جستجو در عنوان، توضیحات یا دسته‌بندی..."><button class="btn iconbtn" id="themeBtn" title="تغییر تم">☼</button></div>
+<div class="actions">
+ <button class="btn primary" id="addBtn">＋ ثبت استراتژی</button>
+ <button class="btn" id="exportBtn">⬇ پشتیبان‌گیری</button>
+ <button class="btn" id="importBtn">⬆ بازیابی نسخه</button>
+ <button class="btn" id="allBtn">▤ همه استراتژی‌ها</button>
+</div>
+<div class="sectionHead"><h2>فهرست استراتژی‌ها</h2><span class="meta" id="shown"></span></div>
+<div class="filters" id="filters"></div>
+<div id="list"></div>
+<div class="footer"><div class="footerBrand">کتاب طلایی فرهاد</div><div class="footLine"><span>تهیه‌کننده: <strong>فرهاد نیکزاد</strong></span><i>·</i><a href="tel:09131315089">۰۹۱۳۱۳۱۵۰۸۹</a><i>·</i><a href="mailto:farhadnikzad.pa5x@gmail.com">farhadnikzad.pa5x@gmail.com</a><i>·</i><span>نسخه ۱.۶</span></div></div>
+</div>
+
+<div class="modal hidden" id="formModal"><div class="sheet">
+ <div class="sheetHead"><h2 id="formTitle">ثبت استراتژی جدید</h2><button class="btn iconbtn" id="closeForm">✕</button></div>
+ <form id="strategyForm">
+ <div class="formgrid">
+  <div class="field full"><label>عنوان استراتژی *</label><input id="title" required maxlength="100" placeholder="مثلاً شکست ساختار بازار"></div>
+  <div class="field"><label>دسته‌بندی</label><select id="category"><option>پرایس اکشن</option><option>اسمارت مانی (SMC)</option><option>اندیکاتوری</option><option>عرضه و تقاضا</option><option>الگوهای کلاسیک</option><option>ترکیبی</option><option>سایر</option></select></div>
+  <div class="field"><label>تایم‌فریم</label><select id="timeframe"><option>۱ دقیقه</option><option>۵ دقیقه</option><option>۱۵ دقیقه</option><option>۳۰ دقیقه</option><option>۱ ساعت</option><option>۴ ساعت</option><option>روزانه</option><option>چند تایم‌فریم</option></select></div>
+  <div class="field"><label>وضعیت بررسی</label><select id="status"><option>آزمایش‌نشده</option><option>در حال بررسی</option><option>بررسی‌شده</option><option>نیازمند اصلاح</option></select></div>
+  <div class="field"><label>نماد / بازار</label><input id="symbol" value="XAUUSD" placeholder="XAUUSD"></div>
+  <div class="field full"><label>شرایط و توضیحات استراتژی</label><textarea id="description" placeholder="منطق تشکیل الگو و شرایطی که مشاهده کردی..."></textarea></div>
+  <div class="field full"><label>شرایط ورود</label><textarea id="entry" placeholder="شرایطی که برای ورود بررسی می‌کنی..."></textarea></div>
+  <div class="field full"><label>شرایط خروج و مدیریت معامله</label><textarea id="exit" placeholder="حد ضرر، حد سود و شرایط خروج..."></textarea></div>
+  <div class="field full"><label>نکات و تجربه شخصی</label><textarea id="notes" placeholder="نکات مهم، موارد ناموفق و چیزهایی که باید بیشتر بررسی شوند..."></textarea></div>
+  <div class="field full filebox"><small>افزودن تصاویر چارت (می‌توانی چند عکس انتخاب کنی)</small><input type="file" id="images" accept="image/*" multiple><div class="preview" id="imagePreview"></div></div>
+  <div class="field full filebox"><small>افزودن کلیپ ویدئویی کوتاه (در مجموع حجم پیوست‌ها را مدیریت کن)</small><input type="file" id="videos" accept="video/*" multiple><div class="preview" id="videoPreview"></div></div>
+  <div class="field full"><label><input type="checkbox" id="favorite" style="width:auto;vertical-align:middle"> افزودن به علاقه‌مندی‌ها ⭐</label></div>
+ </div>
+ <div style="display:flex;gap:8px;margin-top:12px"><button class="btn primary" style="flex:1" type="submit">ذخیره استراتژی</button><button class="btn" type="button" id="cancelForm">انصراف</button></div>
+ </form>
+</div></div>
+
+<div class="modal hidden" id="detailModal"><div class="sheet">
+ <div class="sheetHead"><h2 id="detailTitle">جزئیات استراتژی</h2><button class="btn iconbtn" id="closeDetail">✕</button></div>
+ <div id="detailBody"></div>
+</div></div>
+<div class="lightbox hidden" id="imageLightbox"><button type="button" id="closeLightbox" aria-label="بستن">×</button><img id="lightboxImage" alt="نمایش بزرگ تصویر چارت"></div>
+<input type="file" id="backupFile" accept="application/json,.json" class="hidden">
+<div id="toast" class="toast hidden"></div>
+<script>
+const DB='farhadGoldBookDB', STORE='strategies';
+let db, records=[], editingId=null, pendingImages=[], pendingVideos=[], activeFilter='همه';
+const $=id=>document.getElementById(id);
+const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
+function openDB(){return new Promise((resolve,reject)=>{let r=indexedDB.open(DB,1);r.onupgradeneeded=()=>{let d=r.result;if(!d.objectStoreNames.contains(STORE)){let s=d.createObjectStore(STORE,{keyPath:'id'});s.createIndex('number','number',{unique:true})}};r.onsuccess=()=>{db=r.result;resolve()};r.onerror=()=>reject(r.error)})}
+function tx(mode='readonly'){return db.transaction(STORE,mode).objectStore(STORE)}
+function getAll(){return new Promise((res,rej)=>{let r=tx().getAll();r.onsuccess=()=>res(r.result.sort((a,b)=>a.number-b.number));r.onerror=()=>rej(r.error)})}
+function save(rec){return new Promise((res,rej)=>{let r=tx('readwrite').put(rec);r.onsuccess=()=>res();r.onerror=()=>rej(r.error)})}
+function del(id){return new Promise((res,rej)=>{let r=tx('readwrite').delete(id);r.onsuccess=()=>res();r.onerror=()=>rej(r.error)})}
+function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2600)}
+function theme(){let t=localStorage.getItem('fgb-theme')||'dark';document.documentElement.dataset.theme=t;$('themeBtn').textContent=t==='dark'?'☀':'☾'}
+$('themeBtn').onclick=()=>{let t=document.documentElement.dataset.theme==='dark'?'light':'dark';localStorage.setItem('fgb-theme',t);theme()};
+function render(){
+ let q=$('search').value.trim().toLowerCase();
+ let cats=['همه',...new Set(records.map(x=>x.category))];
+ $('filters').innerHTML=cats.map(c=>`<button class="chip ${activeFilter===c?'active':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+ $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{activeFilter=b.dataset.cat;render()});
+ let shown=records.filter(r=>(activeFilter==='همه'||r.category===activeFilter)&&(!q||[r.title,r.category,r.description,r.notes,r.symbol].join(' ').toLowerCase().includes(q)));
+ $('count').textContent=fa(records.length);$('mediaCount').textContent=fa(records.reduce((n,r)=>n+(r.images||[]).length+(r.videos||[]).length,0));$('shown').textContent=`نمایش ${fa(shown.length)} مورد`;
+ $('list').innerHTML=shown.length?shown.map(r=>`<article class="card">
+  <div class="cardTop"><div><div class="num">#${fa(r.number)}</div><h3>${esc(r.title)} ${r.favorite?'⭐':''}</h3></div><span class="badge">${esc(r.category)}</span></div>
+  <div class="meta"><span>◷ ${esc(r.timeframe)}</span><span>${esc(r.symbol||'XAUUSD')}</span><span>${esc(r.status)}</span><span>${fa((r.images||[]).length+(r.videos||[]).length)} پیوست</span></div>
+  ${r.description?`<div class="desc">${esc(r.description.slice(0,180))}${r.description.length>180?'…':''}</div>`:''}
+  <div class="cardBtns"><button class="btn soft" data-view="${r.id}">مشاهده</button><button class="btn" data-edit="${r.id}">ویرایش</button><button class="btn danger" data-del="${r.id}">حذف</button></div>
+ </article>`).join(''):'<div class="empty">هنوز استراتژی ثبت نشده است.<br>از دکمه «ثبت استراتژی» برای ساخت اولین یادداشت استفاده کن.</div>';
+ $('list').querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>view(b.dataset.view));
+ $('list').querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>edit(b.dataset.edit));
+ $('list').querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>removeRec(b.dataset.del));
+}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function resetForm(){ $('strategyForm').reset();$('symbol').value='XAUUSD';pendingImages=[];pendingVideos=[];$('imagePreview').innerHTML='';$('videoPreview').innerHTML='';editingId=null}
+function openForm(){ $('formModal').classList.remove('hidden'); }
+function closeForm(){ $('formModal').classList.add('hidden');resetForm()}
+$('addBtn').onclick=()=>{resetForm();$('formTitle').textContent='ثبت استراتژی جدید';openForm()};
+$('closeForm').onclick=$('cancelForm').onclick=closeForm;
+$('images').onchange=e=>{const picked=Array.from(e.target.files||[]);if(picked.length){pendingImages=[...pendingImages,...picked];previewFiles(pendingImages,'imagePreview','image')}e.target.value=''};
+$('videos').onchange=e=>{const picked=Array.from(e.target.files||[]);if(picked.length){pendingVideos=[...pendingVideos,...picked];previewFiles(pendingVideos,'videoPreview','video')}e.target.value=''};
+
+// Robust local preview for Android gallery files.
+function previewFiles(files,id,type){
+ const box=$(id); box.innerHTML='';
+ if(!files.length){box.innerHTML='<span class="previewMsg">فایلی انتخاب نشده است.</span>';return}
+ files.forEach((file,index)=>{
+   const wrap=document.createElement('div');wrap.style.cssText='flex:0 0 112px;display:flex;flex-direction:column;gap:4px;';
+   const el=document.createElement(type==='image'?'img':'video');el.style.cssText='display:block;width:105px;height:75px;object-fit:contain;border-radius:9px;background:#111;';
+   if(type==='video'){el.controls=true;el.preload='metadata';el.playsInline=true;el.setAttribute('playsinline','');el.setAttribute('webkit-playsinline','')} else el.alt='پیش‌نمایش تصویر چارت';
+   const msg=document.createElement('span');msg.className='previewMsg';msg.textContent='در حال بارگذاری…';
+   el.onload=()=>{msg.textContent='تصویر '+(index+1)+' آماده است'};
+   el.onloadeddata=()=>{msg.textContent='ویدئو '+(index+1)+' آماده است'};
+   el.onerror=()=>{msg.textContent='این فایل باز نشد؛ JPG یا PNG را امتحان کن.'};
+   wrap.append(el,msg);box.appendChild(wrap);
+   try{const url=URL.createObjectURL(file);el.src=url;}catch(err){msg.textContent='مرورگر نتوانست فایل را باز کند.'}
+ });
+}
+async function edit(id){let r=records.find(x=>x.id===id);if(!r)return;resetForm();editingId=id;$('formTitle').textContent='ویرایش استراتژی';['title','category','timeframe','status','symbol','description','entry','exit','notes','favorite'].forEach(k=>$(k).value=r[k]??'');$('favorite').checked=!!r.favorite;pendingImages=r.images||[];pendingVideos=r.videos||[];renderStoredPreview(pendingImages,'imagePreview','image');renderStoredPreview(pendingVideos,'videoPreview','video');openForm()}
+function renderStoredPreview(arr,id,type){
+ const box=$(id);box.innerHTML='';
+ if(!arr.length){box.innerHTML='<span class="previewMsg">هنوز فایلی پیوست نشده است.</span>';return}
+ arr.forEach((blob,index)=>{
+   const wrap=document.createElement('div');wrap.style.cssText='flex:0 0 112px;display:flex;flex-direction:column;gap:4px;';
+   const el=document.createElement(type==='image'?'img':'video');el.style.cssText='display:block;width:105px;height:75px;object-fit:contain;border-radius:9px;background:#111;';
+   if(type==='video'){el.controls=true;el.preload='metadata';el.playsInline=true;el.setAttribute('playsinline','');el.setAttribute('webkit-playsinline','')}else el.alt='تصویر چارت ذخیره‌شده';
+   const msg=document.createElement('span');msg.className='previewMsg';msg.textContent='در حال بارگذاری…';
+   el.onload=()=>{msg.textContent='تصویر ذخیره‌شده '+(index+1)};
+   el.onloadeddata=()=>{msg.textContent='ویدئوی ذخیره‌شده '+(index+1)};
+   el.onerror=()=>{msg.textContent='فایل ذخیره شده اما باز نشد.'};
+   wrap.append(el,msg);box.appendChild(wrap);
+   try{if(blob instanceof Blob){el.src=URL.createObjectURL(blob)}else{msg.textContent='ساختار فایل ذخیره‌شده قابل شناسایی نیست.'}}catch(_){msg.textContent='خواندن فایل ذخیره‌شده ناموفق بود.'}
+ });
+}
+$('strategyForm').onsubmit=async e=>{e.preventDefault();try{
+ let old=editingId?records.find(x=>x.id===editingId):null;
+ let allFiles=[...pendingImages,...pendingVideos];let size=allFiles.reduce((s,f)=>s+(f.size||0),0);
+  if(navigator.storage&&navigator.storage.estimate){
+    try{
+      const estimate=await navigator.storage.estimate();
+      const available=Math.max(0,(estimate.quota||0)-(estimate.usage||0));
+      if(estimate.quota&&size>available*0.9){
+        toast('فضای ذخیره‌سازی مرورگر برای این پیوست‌ها کافی به نظر نمی‌رسد؛ لطفاً فضای آزاد دستگاه را بررسی کن.');
+        return;
+      }
+    }catch(_){}
+  }
+ let rec={id:old?.id||crypto.randomUUID(),number:old?.number||((records.reduce((m,r)=>Math.max(m,r.number),0))+1),title:$('title').value.trim(),category:$('category').value,timeframe:$('timeframe').value,status:$('status').value,symbol:$('symbol').value.trim(),description:$('description').value,entry:$('entry').value,exit:$('exit').value,notes:$('notes').value,favorite:$('favorite').checked,images:pendingImages,videos:pendingVideos,created:old?.created||Date.now(),updated:Date.now()};
+ await save(rec);records=await getAll();closeForm();render();toast('استراتژی با موفقیت ذخیره شد.');
+ }catch(err){console.error(err);
+  if(err&&err.name==='QuotaExceededError')toast('فضای ذخیره‌سازی مرورگر پر شده است؛ فضای آزاد دستگاه را بررسی کن.');
+  else toast('ذخیره انجام نشد: '+((err&&err.message)||'خطای نامشخص'));
+}};
+async function removeRec(id){let r=records.find(x=>x.id===id);if(!r||!confirm(`استراتژی «${r.title}» حذف شود؟`))return;await del(id);records=await getAll();render();toast('استراتژی حذف شد.')}
+let detailObjectUrls=[];
+let lightboxUrl=null;
+function releaseDetailUrls(){detailObjectUrls.forEach(u=>URL.revokeObjectURL(u));detailObjectUrls=[]}
+function showLargeImage(blob){
+ try{if(lightboxUrl)URL.revokeObjectURL(lightboxUrl);lightboxUrl=URL.createObjectURL(blob);$('lightboxImage').src=lightboxUrl;$('imageLightbox').classList.remove('hidden')}
+ catch(err){toast('باز کردن تصویر ممکن نشد.')}
+}
+function closeLightbox(){ $('imageLightbox').classList.add('hidden');$('lightboxImage').removeAttribute('src');if(lightboxUrl){URL.revokeObjectURL(lightboxUrl);lightboxUrl=null} }
+$('closeLightbox').onclick=closeLightbox;
+$('imageLightbox').onclick=e=>{if(e.target===$('imageLightbox'))closeLightbox()};
+function view(id){
+ const r=records.find(x=>x.id===id);if(!r){toast('استراتژی پیدا نشد.');return}
+ $('detailTitle').textContent=`#${fa(r.number)} · ${r.title}`;
+ const fields=[['دسته‌بندی',r.category],['تایم‌فریم',r.timeframe],['وضعیت بررسی',r.status],['نماد',r.symbol],['توضیحات',r.description],['شرایط ورود',r.entry],['شرایط خروج',r.exit],['یادداشت شخصی',r.notes]];
+ $('detailBody').innerHTML=fields.filter(x=>x[1]).map(x=>`<div class="card"><b>${esc(x[0])}</b><div class="desc">${esc(x[1])}</div></div>`).join('');
+ releaseDetailUrls();closeLightbox();$('detailModal').classList.remove('hidden');
+ const media=[...(r.images||[]).map(b=>({b,type:'image'})),...(r.videos||[]).map(b=>({b,type:'video'}))];
+ if(!media.length)return;
+ const d=document.createElement('div');d.className='detailMedia';$('detailBody').appendChild(d);
+ media.forEach((m,index)=>{
+   const tile=document.createElement('div');tile.className='mediaTile';
+   const label=document.createElement('small');label.textContent=(m.type==='image'?'تصویر ':'ویدئو ')+fa(index+1);tile.appendChild(label);
+   try{
+     if(!(m.b instanceof Blob))throw new Error('Attachment is not a Blob');
+     const url=URL.createObjectURL(m.b);detailObjectUrls.push(url);
+     if(m.type==='image'){
+       const img=document.createElement('img');img.alt='تصویر چارت؛ برای بزرگ‌نمایی لمس کن';img.loading='lazy';img.src=url;
+       img.addEventListener('click',()=>showLargeImage(m.b));
+       img.addEventListener('error',()=>{label.textContent+=' · خطا در نمایش'});
+       tile.appendChild(img);
+     }else{
+       const video=document.createElement('video');video.controls=true;video.preload='metadata';video.playsInline=true;video.setAttribute('playsinline','');video.setAttribute('webkit-playsinline','');video.src=url;
+       video.addEventListener('error',()=>{label.textContent+=' · خطا در پخش'});
+       tile.appendChild(video);
+     }
+   }catch(err){label.textContent+=' · فایل قابل خواندن نیست';console.error(err)}
+   d.appendChild(tile);
+ });
+}
+$('closeDetail').onclick=()=>{$('detailModal').classList.add('hidden');closeLightbox();releaseDetailUrls()};
+$('search').oninput=render;$('allBtn').onclick=()=>{activeFilter='همه';$('search').value='';render();window.scrollTo({top:450,behavior:'smooth'})};
+function blobToDataURL(blob){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(blob)})}
+function dataURLToBlob(url){const [head,data]=url.split(',');const mime=(head.match(/data:([^;]+)/)||[])[1]||'application/octet-stream';const bin=atob(data);const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return new Blob([bytes],{type:mime})}
+$('exportBtn').onclick=async()=>{let stage='خواندن اطلاعات';try{let data=await getAll();let portable=[];for(let i=0;i<data.length;i++){let r=data[i];stage='آماده‌سازی استراتژی '+(r.number||i+1);let imgs=[];for(const b of (r.images||[])){stage='تبدیل عکس‌های استراتژی '+(r.number||i+1);imgs.push(await blobToDataURL(b))}let vids=[];for(const b of (r.videos||[])){stage='تبدیل ویدئوهای استراتژی '+(r.number||i+1);vids.push(await blobToDataURL(b))}portable.push({...r,images:imgs,videos:vids})}stage='ساخت فایل پشتیبان';let json=JSON.stringify({app:'FARHAD GOLD BOOK',version:2,exportedAt:new Date().toISOString(),records:portable});let blob=new Blob([json],{type:'application/json'});stage='آماده‌سازی دانلود';let a=document.createElement('a');let url=URL.createObjectURL(blob);a.href=url;a.download='Farhad_Gold_Book_Backup_'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);toast('فایل پشتیبان آماده شد؛ پوشهٔ دانلودها را بررسی کن.')}catch(e){console.error('Backup failed at: '+stage,e);let reason=(e&&((e.name||'')+': '+(e.message||''))).trim();toast('خطا در مرحلهٔ «'+stage+'»'+(reason?' — '+reason:''));}}
+$('importBtn').onclick=()=>$('backupFile').click();
+$('backupFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let obj=JSON.parse(await f.text());if(!obj||!Array.isArray(obj.records))throw Error();if(!confirm('بازیابی، اطلاعات هم‌شماره موجود را جایگزین می‌کند و موارد دیگر را نگه می‌دارد. ادامه می‌دهی؟'))return;for(let r of obj.records){if(r.id&&r.title&&Number.isFinite(r.number)){r.images=await Promise.all((r.images||[]).map(x=>typeof x==='string'&&x.startsWith('data:')?dataURLToBlob(x):x));r.videos=await Promise.all((r.videos||[]).map(x=>typeof x==='string'&&x.startsWith('data:')?dataURLToBlob(x):x));await save(r)}}records=await getAll();render();toast('بازیابی اطلاعات و پیوست‌ها انجام شد.')}catch(err){toast('فایل پشتیبان معتبر نیست.')}finally{e.target.value=''}};
+(async()=>{theme();try{await openDB();records=await getAll();render()}catch(e){$('list').innerHTML='<div class="empty">مرورگر اجازه ذخیره‌سازی محلی را نداده است. لطفاً در Chrome باز کن.</div>'}})();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
